@@ -52,7 +52,7 @@
 <br>undawn / trua  <sup><sub>uneasy alliance: new dawn(?) / the robloxia: uneasy alliance(?)</sub></sup>  staff(?). rust_010, rochas313, 007n7
 <br>area-14  <sup><sub>scp: area-14(?)</sub></sup>  staff(?). blue, rochas313, the second coming, king orange, slasher
 <br><sup><sub>and for one last time, i will not rejoin area-14 or undawn / trua due to personal reasons</sub></sup>
-<br>esm  <sup><sub>endsim</sub></sup>  th✦m. rochas313, the second coming, the chosen one, the knocker, msak__, cuphead, tenna
+<br>esm  <sup><sub>endsim</sub></sup>  th✦m. rochas313, the second coming, the knocker, msak__, cuphead, tenna
 <br>f🐾b  <sup><sub>foodbats</sub></sup>  pon. spamtenna divorce cake, creeper milk
 <br>sms  <sup><sub>scarlet meadow sentry</sub></sup>  bee. vine staff, rochas313 
 </details>
