@@ -23,7 +23,7 @@
 </p>
 <p align="center">
 <sup><b>please be aware that we block <i>everyone</i> who we see sit at (or around) proship tree in safe server #1!
-<br>we don't exactly have a dni since those don't usually work, but we do block freely.   that includes <i>everyone</i> who we know are proshippers or support that kinda thing <i>at all</i>.
+<br>we don't exactly have an in-depth dni list yet, but we do block freely and will block everyone who falls under basic dni criteria.   that includes <i>everyone</i> who we know are proshippers or support that kinda thing <i>at all</i>.
 <br><sub><sup>this also includes anyone we know who's radqueer or uses any similar labels.</sup></sub>
 <br>we also will avoid any regiments, scouts, or species who advertise too close to the protree for our safety.
 <br>we block anyone who we believe to be copytown bots.
